@@ -4,7 +4,7 @@ Astro static site for Twin County Outdoor Services (Aledo, TX landscaping/hardsc
 
 ## New machine / new Claude account setup
 - Source of truth is GitHub: `github.com/clnbrns/twin-county-landscaping` (branch `main`; clone over HTTPS or SSH, whichever the new machine is set up for). Clone it to a normal local folder such as `~/Projects/tcos-website`, NOT inside iCloud Drive. iCloud is why builds and git are so slow here, and it syncs `node_modules` badly.
-- The remote is SSH (`git@github.com:clnbrns/twin-county-landscaping.git`), so the new machine needs a GitHub SSH key, or switch the remote to HTTPS.
+- On this machine the remote is HTTPS (`https://github.com/clnbrns/twin-county-landscaping.git`), switched from SSH on Dec 9, 2026 because there is no GitHub SSH key here; pushes authenticate through the `gh` sign-in. A machine with an SSH key can use `git@github.com:clnbrns/twin-county-landscaping.git` instead.
 - Then `npm install`, `npm run build` (sanity check), and `npm run dev` or the `tcos-dev` preview. This machine used Node v26.3.1; any recent Node should work.
 - **Not in git: `src/assets/` (full-size source photos, gitignored as too large), plus the generated `twin-county-*.pdf`/`site-pdf/` exports and any `.env`.** The processed WebPs the site actually serves are committed under `public/`, so the site builds and deploys fine without them. But if you want to process new photos, copy `src/assets/` over from the old machine (the iCloud copy of this folder has it). Back it up before you retire the old computer.
 - Tracked config that comes along with the clone: `netlify.toml`, `.claude/launch.json`, `package-lock.json`.

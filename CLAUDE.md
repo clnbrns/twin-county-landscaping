@@ -23,7 +23,7 @@ Astro static site for Twin County Outdoor Services (Aledo, TX landscaping/hardsc
 ## Working in this repo
 - The project lives in iCloud Drive, so everything is slow. `npm run build` takes about 4-5 minutes; run it in the background. The dev server (`tcos-dev` in `.claude/launch.json`, port 4321) takes 1-4 minutes to start and sometimes never comes up. If it stalls, verify with a production build and inspect `dist/`.
 - Do not run `astro check`: `@astrojs/check` is not installed and it blocks on an interactive install prompt.
-- There are hidden Netlify stub forms in `src/layouts/Base.astro` named `quote` and `quick-quote`, the same names as the real forms. When testing or scripting, select the real one with `form[data-netlify]`.
+- There are hidden Netlify stub forms in `src/layouts/Base.astro` named `quote` and `quick-quote`, the same names as the real forms. In source and local builds, select the real one with `form[data-netlify]`. On the live site Netlify strips that attribute, so select it with `form[action="/thank-you/"]`.
 
 ## Geo pages (the main SEO lever)
 - Standalone landing pages are `src/pages/<service>-<city>-tx.astro`. Every one must be added to `GEO_PAGES` in `src/data/geoPages.ts`, or it gets no internal links. The registry drives the area pages, the service hub "by city" cards, and the `GeoLinks` block at the bottom of each geo page.

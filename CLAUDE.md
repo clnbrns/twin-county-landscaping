@@ -32,6 +32,7 @@ Astro static site for Twin County Outdoor Services (Aledo, TX landscaping/hardsc
 - Best template to copy: `landscape-design-*-tx.astro` (design), `hardscaping-*-tx.astro`, `french-drains-*-tx.astro`, `retaining-walls-*-tx.astro`. Use `provider: { '@id': 'https://twincountyoutdoorservices.com/#business' }` in schema, not a duplicated LocalBusiness block.
 - Do not create two pages for the same city+service intent (cannibalization). Retitle the existing page instead. Example: `drainage-aledo-tx.astro` serves Aledo French drains and leads with "French Drains".
 - `src/pages/services/[slug].astro` has `SEO_OVERRIDES` for hub-page titles. Only name cities there that do NOT have their own dedicated page for that service. The H1 on that template is hardcoded "in Aledo, TX" (known title/H1 mismatch, left alone on purpose).
+- Tree pages (Dec 9, 2026): `tree-services-aledo-tx.astro` and `tree-services-weatherford-tx.astro` are the dedicated tree pages. The hub `tree-services` entry in `SEO_OVERRIDES` must not name Aledo or Weatherford: the hub was outranking the Aledo page for Aledo tree searches. Several claims and prices on both pages were not confirmed with Lucas; the list is in `docs/seo-playbook.md` section 5a.
 - `src/pages/areas/[slug].astro` has a smaller `SEO_OVERRIDES` (only `ranger-tx`). Check GSC page-level data before adding more.
 - `hardscaping-parker-county-tx.astro` is intentionally standalone (county, not city): no `GeoLinks`, not in the registry, manual links instead.
 

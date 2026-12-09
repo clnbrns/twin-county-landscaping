@@ -279,3 +279,14 @@ export const AREAS: Area[] = [
 ];
 
 export const AREA_BY_SLUG = Object.fromEntries(AREAS.map((a) => [a.slug, a]));
+
+// The home market and the nearby cities worth a regular drive (Dec 2026 market
+// study, docs/market-study-2026-12.md). The footer and contact page list only
+// these. Every area page still exists and is linked from /areas.
+export const FEATURED_AREA_SLUGS = [
+  'aledo-tx', 'willow-park-tx', 'hudson-oaks-tx', 'weatherford-tx', 'benbrook-tx', 'fort-worth-tx',
+  'white-settlement-tx', 'lake-worth-tx', 'brock-tx', 'springtown-tx', 'azle-tx', 'lakeside-tx',
+  'pelican-bay-tx', 'saginaw-tx', 'keller-tx', 'north-richland-hills-tx', 'colleyville-tx',
+  'granbury-tx', 'cresson-tx',
+];
+export const FEATURED_AREAS = FEATURED_AREA_SLUGS.map((s) => AREA_BY_SLUG[s]).filter(Boolean);

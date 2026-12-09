@@ -1,7 +1,7 @@
 ---
 import { SITE } from '../data/site';
 import { SERVICES } from '../data/services';
-import { AREAS } from '../data/areas';
+import { FEATURED_AREAS } from '../data/areas';
 ---
 
 <footer class="bg-brand-green-dark text-white mt-16">
@@ -26,9 +26,10 @@ import { AREAS } from '../data/areas';
     <div>
       <div class="font-heading font-semibold mb-3">Service Areas</div>
       <ul class="space-y-1 text-sm">
-        {AREAS.map((a) => (
+        {FEATURED_AREAS.map((a) => (
           <li><a href={`/areas/${a.slug}`} class="text-white/90 hover:text-white no-underline">{a.city}, {a.state}</a></li>
         ))}
+        <li class="pt-1"><a href="/areas" class="text-white font-semibold hover:underline no-underline">All service areas →</a></li>
       </ul>
     </div>
 

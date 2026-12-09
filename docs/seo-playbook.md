@@ -32,6 +32,8 @@ Last updated 2026-10-29. Companion to `CLAUDE.md` (rules and gotchas). This file
 - `c1e2ae0` (Oct 22): GA4 lead tracking + `/thank-you/`.
 - `812c4f2` (Oct 23): Frisco and McKinney landscape design + hardscaping (4 pages, 2 area entries), framed as project-scope work. Built on Colin's say-so; there was no Twin County query data in hand, so the service mix is a guess.
 - Each push was followed by an IndexNow ping.
+- `4b05412` (Dec 9): tree page de-cannibalization. `/tree-services-aledo-tx` retitled "Tree Service in Aledo, TX: Trimming, Removal & Planting", new H1, description with the page's own price ranges, renamed service cards, three new FAQs (downed trees, oak trimming, planting). Hub `/services/tree-services` got a `SEO_OVERRIDES` entry ("... in Western DFW") so its title no longer names Aledo.
+- `afc7067` (Dec 9): new `/tree-services-weatherford-tx` (in `GEO_PAGES`), leading with tree planting. Hub description now names neither Aledo nor Weatherford and points to both pages.
 
 ## 5. Open items / next steps
 1. **GA4 manual step:** mark `generate_lead` and `phone_click` key events; submit a real test lead; link Search Console to GA4 if not linked.
@@ -42,6 +44,14 @@ Last updated 2026-10-29. Companion to `CLAUDE.md` (rules and gotchas). This file
 6. **Google Business Profile:** keep growing reviews, then fill `reviewCount` / `ratingValue` in `src/data/site.ts` to turn on `aggregateRating` schema. Still pending offline from Lucas: Houzz profile, BBB / licensed badge.
 7. **Content:** more blog posts in the style of the two that hold attention, with links into the matching service and city pages; investigate why rock-beds and landscape-design hub pages lose visitors in seconds.
 8. **Other demand seen but not built:** Granbury sprinkler repair (about 118 impressions; TCOS installs/extends irrigation but defers complex repairs to licensed irrigators, so a weak fit); Stephenville lawn care/mowing queries (about 150 impressions; TCOS does not offer recurring lawn care).
+
+## 5a. Tree pages (Dec 9, 2026 export, 12 months, Web)
+- Tree queries: 134 queries, 7,895 impressions, 0 clicks. 6,794 of those impressions were Aledo queries; Weatherford about 850 (top: `tree planting service in weatherford` 211, `tree service weatherford` 150, `tree planting services in weatherford` 86), all at position 68-103.
+- Cause for Aledo: the hub `/services/tree-services` (title and H1 "Tree Services in Aledo, TX") took the impressions (4,966, position 20.7) while the dedicated `/tree-services-aledo-tx` (live since Oct 22) had 10. Fixed in the title/description only; the hub H1 is still the hardcoded "in Aledo, TX" template heading.
+- Risk taken knowingly: retitling the hub may lose its position-21 Aledo impressions before the Aledo page picks them up. It had 0 clicks there.
+- Check at the next export: impressions and position for `/tree-services-aledo-tx/` and `/tree-services-weatherford-tx/` versus the hub. If the hub still outranks the Aledo page for Aledo queries, the hub H1 is the next thing to change.
+- Not verified with Lucas when shipped: downed-tree haul-off and "call or text Lucas with a photo" wording; oak trimming advice (avoid Feb-Jun, seal cuts; written from memory, not looked up); the Weatherford page reuses the Aledo price ranges ($150-$600 trimming, $400-$1,500 removal) and the Aledo tree photos; "large tree work", acreage planting and watering-plan claims; how much tree work Lucas wants at all.
+- No other tree city pages. Check the Queries export for demand before adding one.
 
 ## 6. Method (to repeat the analysis)
 - GSC export zip contains `Queries.csv`, `Pages.csv`, `Chart.csv`, `Devices.csv`, `Countries.csv`.

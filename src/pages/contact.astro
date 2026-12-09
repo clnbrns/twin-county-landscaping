@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import { SITE } from '../data/site';
-import { AREAS } from '../data/areas';
+import { FEATURED_AREAS } from '../data/areas';
 ---
 <Base
   title={`Request a Free Quote | ${SITE.name} — Aledo, TX`}
@@ -45,7 +45,8 @@ import { AREAS } from '../data/areas';
         <div>
           <h2 class="text-2xl">Where we work</h2>
           <ul class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-x-3 gap-y-2 text-sm">
-            {AREAS.map((a) => <li><a href={`/areas/${a.slug}`}>{a.city}, {a.state}</a></li>)}
+            {FEATURED_AREAS.map((a) => <li><a href={`/areas/${a.slug}`}>{a.city}, {a.state}</a></li>)}
+            <li><a href="/areas" class="font-semibold">All service areas →</a></li>
           </ul>
         </div>
       </aside>

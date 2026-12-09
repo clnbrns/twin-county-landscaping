@@ -4,7 +4,7 @@ import { AREAS } from '../data/areas';
 const REGIONS = [
   {
     name: 'Western DFW',
-    slugs: ['aledo-tx', 'benbrook-tx', 'fort-worth-tx', 'white-settlement-tx', 'lake-worth-tx', 'azle-tx', 'cresson-tx'],
+    slugs: ['aledo-tx', 'benbrook-tx', 'fort-worth-tx', 'white-settlement-tx', 'lake-worth-tx', 'azle-tx', 'lakeside-tx', 'pelican-bay-tx', 'cresson-tx'],
   },
   {
     name: 'Parker County',
@@ -16,11 +16,7 @@ const REGIONS = [
   },
   {
     name: 'Northeast Tarrant',
-    slugs: ['keller-tx', 'colleyville-tx', 'grapevine-tx', 'north-richland-hills-tx'],
-  },
-  {
-    name: 'Dallas Metro',
-    slugs: ['dallas-tx', 'irving-tx', 'arlington-tx'],
+    slugs: ['keller-tx', 'colleyville-tx', 'north-richland-hills-tx'],
   },
   {
     name: 'Lake Country',
@@ -33,7 +29,7 @@ const AREA_BY_SLUG = Object.fromEntries(AREAS.map((a) => [a.slug, a]));
 <section class="container-x py-16">
   <div class="text-center max-w-2xl mx-auto mb-10">
     <h2>Where we work</h2>
-    <p class="text-brand-muted mt-2">Based in Aledo. We serve the full Western DFW corridor, Parker County, North &amp; Northeast Tarrant, the Dallas metro for the right project, and out to the lake country — with neighborhoods we know by name.</p>
+    <p class="text-brand-muted mt-2">Based in Aledo. Most of our work is in Aledo, Parker County, and the west side of Fort Worth, with neighborhoods we know by name. We also take on walls, drainage, and patios across North and Northeast Tarrant and out to the lake country.</p>
   </div>
 
   <div class="space-y-10">
@@ -73,6 +69,6 @@ const AREA_BY_SLUG = Object.fromEntries(AREAS.map((a) => [a.slug, a]));
   </div>
 
   <p class="text-center text-sm text-brand-muted mt-10">
-    Don't see your town? <a href="/contact" class="text-brand-green-dark font-semibold">Ask Lucas</a> — if it's a reasonable drive from Aledo, the answer is usually yes.
+    Don't see your town? <a href="/areas" class="text-brand-green-dark font-semibold">See every area we serve</a> or <a href="/contact" class="text-brand-green-dark font-semibold">ask Lucas</a>. If the project justifies the drive from Aledo, the answer is usually yes.
   </p>
 </section>

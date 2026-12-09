@@ -11,6 +11,88 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'french-drain-cost-north-texas',
+    title: 'French Drain Cost in North Texas: $30–$70 Per Linear Foot',
+    description:
+      'French drains in North Texas run $30–$70 per linear foot installed, and most full systems land between $2,500 and $8,000. Here is what moves the price on clay soil.',
+    publishDate: '2026-12-09',
+    category: 'Drainage',
+    readTime: '6 min read',
+    body: [
+      'Most residential French drains we install across Aledo, Weatherford, and Western DFW run $30–$70 per linear foot installed. Most full systems land between $2,500 and $8,000. Larger acreage systems with several drain runs and collection points typically run $5,000–$15,000. Those are wide ranges, and the rest of this guide explains where a given yard falls inside them.',
+      'Start with length, because it is the easiest part to estimate yourself. Walk the line the water needs to travel, from the wet area to the place it can legally and safely discharge, usually the street, a swale, or a low corner of the lot. A 60-foot run at $30–$70 per foot works out to $1,800–$4,200. A 120-foot run that wraps the back of the house and exits at the curb works out to $3,600–$8,400. Homeowners often measure only the wet spot. The pipe has to reach somewhere the water can leave, and that outlet run is usually the bigger number.',
+      'Depth is the second driver, and North Texas clay is why. Clay does not let water soak down, so the trench has to be deep enough to intercept water moving sideways through the soil and still keep a steady slope to the outlet. Deeper trenches mean more digging, more clay hauled off, and more washed rock brought in. A shallow drain that only catches surface water costs less and often does not fix the problem it was bought for.',
+      'What is in the way matters as much as the trench itself. An open stretch of lawn is the cheap case. Costs climb when the line has to cross or pass under a sidewalk, run alongside a fence with no room for equipment, weave through sprinkler lines and tree roots, or go through beds and sod that have to be put back afterward. Tight side yards between newer homes are a common example: the work gets done by hand, and it takes longer.',
+      'Materials account for the rest of the spread. A drain that lasts is a trench lined with filter fabric, filled with washed rock, with perforated pipe set at a consistent slope and a solid pipe carrying the water to the outlet. The low quotes usually get there by using thin corrugated pipe, skipping the fabric, or backfilling with the clay that came out of the trench. Those drains work for a season or two, then silt up. Ask every contractor what pipe, what rock, and what fabric they are pricing.',
+      'Many drainage jobs are more than a French drain, and the quote should say which parts are which. Catch basins collect surface water at low spots. Downspout lines carry roof water underground instead of dumping it at the foundation. Regrading fixes yards that slope the wrong way. Sometimes a few downspout lines and a little grading solve the problem for less than a full French drain would cost, which is why the diagnosis comes before the price.',
+      'Be careful comparing local quotes with national averages you find online. Those figures often describe short interior or foundation drains in other parts of the country, on soil that drains. A yard drain on Parker County or Tarrant County clay is a different job. The fair comparison is between two written, itemized quotes for the same length, depth, materials, and outlet.',
+      'If you are collecting quotes, ask each contractor the same four questions. Where does the water discharge? How deep is the trench and what slope will the pipe hold? What pipe, rock, and fabric are included? What happens to the sod, beds, and sprinkler lines the trench crosses? A contractor who has walked the yard can answer all four on the spot.',
+    ],
+    faqs: [
+      {
+        q: 'How much does a French drain cost per foot in Texas?',
+        a: 'In North Texas, most residential French drains run $30–$70 per linear foot installed. Depth, access, what the trench has to cross, and the materials used decide where a given yard falls in that range.',
+      },
+      {
+        q: 'What does a whole-yard French drain system cost?',
+        a: 'Most full residential systems we install land between $2,500 and $8,000. Acreage properties that need several drain runs and collection points typically run $5,000–$15,000.',
+      },
+      {
+        q: 'Is a French drain worth the money?',
+        a: 'When water is standing against the foundation, drowning the lawn, or washing out beds, yes. Leaving it means paying for the damage instead. It is not always the right fix, though. Some yards need regrading or downspout lines rather than a French drain, and those can cost less.',
+      },
+      {
+        q: 'Why is one French drain quote so much cheaper than another?',
+        a: 'Usually the cheaper quote is shallower, shorter, or uses thin corrugated pipe with no filter fabric and native clay backfill. Ask where the water discharges and what materials are included before comparing prices.',
+      },
+      {
+        q: 'How long does a French drain last?',
+        a: 'A French drain built with filter fabric, washed rock, and rigid perforated pipe at a steady slope should work for decades. Drains built without fabric tend to clog with silt within a few years, especially in clay.',
+      },
+    ],
+  },
+  {
+    slug: 'paver-patio-cost-aledo-fort-worth',
+    title: 'Paver Patio Cost in Aledo & Fort Worth: $15–$30 Per Square Foot',
+    description:
+      'Paver patios in Aledo and Fort Worth run $15–$30 per square foot installed, flagstone $25–$45. Most patio projects land between $8,000 and $25,000. See what moves the price.',
+    publishDate: '2026-12-09',
+    category: 'Hardscaping',
+    readTime: '6 min read',
+    body: [
+      'Most paver patios we build in Aledo, Fort Worth, and the rest of Western DFW run $15–$30 per square foot installed. Flagstone runs $25–$45 per square foot. Most complete patio projects land between $8,000 and $25,000. Here is how to work out where your patio falls and what pushes the number up or down.',
+      'Size is the place to start. A 12-by-16-foot patio is 192 square feet, which works out to roughly $2,900–$5,800 for the paved surface at $15–$30 per square foot. A 20-by-20-foot patio is 400 square feet, or roughly $6,000–$12,000. A 600-square-foot patio that wraps the back of the house comes to roughly $9,000–$18,000. Small patios tend to sit toward the top of the per-foot range, because delivery, equipment, and setup cost about the same whether the patio is 150 square feet or 500.',
+      'Most of what you pay for is under the pavers. On North Texas clay, the ground swells when it is wet and shrinks when it dries. A patio stays flat only if the soil is excavated, a compacted crushed-rock base is built in layers, and the pavers are locked in with edge restraints and joint sand. Contractors who save money on base depth and compaction can quote a lower price. Their patios are the ones with dips and spreading edges two summers later.',
+      'The paver you choose is the next biggest variable. Standard concrete pavers in a simple pattern are at the low end. Larger-format pavers, tumbled or textured finishes, contrasting borders, and patterns like herringbone add both material and labor. Flagstone costs more than pavers because every piece is irregular and has to be fitted by hand.',
+      'Then come the things around the patio, which are usually what turns a $6,000 surface into a $15,000 project. Steps down from the back door. A seat wall or a short retaining wall where the yard slopes. A walkway to the gate or the pool. Drain lines so the new surface does not send water toward the house. Removal of an old slab. Lighting. None of these are upsells for their own sake, but each is a separate line, and a good proposal lists them separately so you can choose.',
+      'Access and grade also matter. A flat backyard with a wide gate is the easy case. A yard that slopes needs either a wall or extra base to build a level surface. A lot with a narrow side yard, common in newer Aledo and west Fort Worth neighborhoods, means material comes in by wheelbarrow instead of by machine.',
+      'Many of the patios we build are extensions of the small concrete slab the builder poured. That is a good use of pavers: the new surface can border and tie into the existing slab, or go over it when the slab is sound. If the slab has cracked or heaved, it should come out, and demolition and haul-off should be on the quote.',
+      'How do pavers compare with concrete on price? Stamped concrete typically runs $15–$25 per square foot installed, so the gap is smaller than most people expect, and plain broom-finished concrete costs less than either. Concrete tends to crack as clay moves under it, and a cracked slab is hard to repair invisibly. Pavers flex, and a settled section can be lifted and re-laid. We wrote a separate comparison of the two if you are deciding between them.',
+    ],
+    faqs: [
+      {
+        q: 'How much does a 20x20 paver patio cost?',
+        a: 'A 20-by-20-foot patio is 400 square feet. At $15–$30 per square foot installed, the paved surface runs roughly $6,000–$12,000. Steps, walls, drainage, and demolition of an old slab are added to that.',
+      },
+      {
+        q: 'Are pavers more expensive than concrete?',
+        a: 'Usually, but not by as much as people expect. Stamped concrete typically runs $15–$25 per square foot installed and standard pavers $15–$30. Plain broom-finished concrete costs less than both. Pavers handle clay movement better and are far easier to repair.',
+      },
+      {
+        q: 'How much more does flagstone cost than pavers?',
+        a: 'Flagstone patios typically run $25–$45 per square foot installed, compared with $15–$30 for pavers. The stone costs more and every piece is fitted by hand.',
+      },
+      {
+        q: 'What is the cheapest way to get a good patio?',
+        a: 'Keep the shape simple, choose a standard paver, and skip the border and pattern work. Do not save money on the base. The excavation and compacted rock under the patio are what keep it flat on clay soil.',
+      },
+      {
+        q: 'Do I need HOA approval for a patio in Aledo or Walsh?',
+        a: 'Many master-planned neighborhoods ask for materials and a layout before work starts. A written proposal that shows the size, location, and paver selection usually covers what a review committee asks for. Check your community guidelines before you schedule the work.',
+      },
+    ],
+  },
+  {
     slug: 'retaining-wall-cost-texas',
     title: 'Retaining Wall Cost in Texas: $40–$150 Per Face-Foot',
     description:

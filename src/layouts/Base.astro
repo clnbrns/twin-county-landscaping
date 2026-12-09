@@ -70,7 +70,9 @@ const localBusinessSchema = {
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.gaMeasurementId}`}></script>
         <script is:inline define:vars={{ gaId: SITE.gaMeasurementId }}>
           window.dataLayer = window.dataLayer || [];
-          function gtag(){ dataLayer.push(arguments); }
+          // define:vars wraps this script in a function, so gtag must be put on window
+          // explicitly or the event code below (and on /thank-you/) cannot see it.
+          window.gtag = function gtag(){ dataLayer.push(arguments); };
           gtag('js', new Date());
           gtag('config', gaId, { anonymize_ip: true });
         </script>

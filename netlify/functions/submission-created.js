@@ -37,6 +37,7 @@ export const handler = async (event) => {
       lines.push(`Services: ${list}`);
     }
     if (data.budget) lines.push(`Budget: ${data.budget}`);
+    if (data.source) lines.push(`Heard via: ${data.source}`);
     if (data.priority) lines.push(`Priority: ${data.priority}`);
     if (data.message) {
       const msg = data.message.length > 200 ? data.message.slice(0, 200) + '…' : data.message;

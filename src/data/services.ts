@@ -5,7 +5,19 @@ export type Service = {
   intro: string;
   included: string[];
   related: string[];
+  // Typical installed price ranges. Only use numbers Lucas has confirmed or that
+  // are already published on the city pages and cost guides. Keep them in sync.
+  pricing?: {
+    label: string; // finishes "What ___ usually costs"
+    lines: { item: string; range: string }[];
+    note: string;
+    guide?: { href: string; text: string };
+  };
 };
+
+// The three services the business leads with. Order matters: it drives the
+// homepage and the top of the services hub.
+export const LEAD_SERVICE_SLUGS = ['retaining-walls', 'french-drains', 'hardscaping'];
 
 export const SERVICES: Service[] = [
   {
@@ -37,6 +49,15 @@ export const SERVICES: Service[] = [
       'Serving Aledo, Keller, Saginaw, NRH, Azle, Benbrook, Weatherford & more',
       'Optional landscape lighting integration',
     ],
+    pricing: {
+      label: 'a retaining wall',
+      lines: [
+        { item: 'Block walls', range: '$40–$80 per face-foot installed' },
+        { item: 'Natural and chopped stone', range: '$70–$150 per face-foot installed' },
+      ],
+      note: 'A face-foot is one foot long by one foot tall. Height, access, demolition, and drainage move the price.',
+      guide: { href: '/blog/retaining-wall-cost-texas', text: 'See what drives retaining wall cost' },
+    },
     related: ['hardscaping', 'water-features', 'landscape-design'],
   },
   {
@@ -67,6 +88,15 @@ export const SERVICES: Service[] = [
       'Proper base prep and drainage',
       'Edge restraints and polymeric joint sand',
     ],
+    pricing: {
+      label: 'a patio',
+      lines: [
+        { item: 'Paver patios', range: '$15–$30 per square foot installed' },
+        { item: 'Flagstone patios', range: '$25–$45 per square foot installed' },
+        { item: 'Most patio projects', range: '$8,000–$25,000' },
+      ],
+      note: 'Paver choice, base depth, pattern, borders, and steps move the price.',
+    },
     related: ['retaining-walls', 'french-drains', 'landscape-design'],
   },
   {
@@ -83,6 +113,14 @@ export const SERVICES: Service[] = [
       'Initial watering instructions',
       'Cleanup and haul-off',
     ],
+    pricing: {
+      label: 'new sod',
+      lines: [
+        { item: 'Project minimum', range: '$3,000' },
+        { item: 'Most full yards', range: '$4,500–$12,000' },
+      ],
+      note: 'Square footage, grass variety, removal of old turf, and grading move the price. Bermuda costs the least; Zoysia runs about 25% higher.',
+    },
     related: ['landscape-design', 'irrigation', 'french-drains'],
   },
   {
@@ -99,6 +137,14 @@ export const SERVICES: Service[] = [
       'Regrading where needed',
       'Serving Aledo, Saginaw, Azle, Keller, Fort Worth, Weatherford & more',
     ],
+    pricing: {
+      label: 'a French drain',
+      lines: [
+        { item: 'French drains', range: '$30–$70 per linear foot installed' },
+        { item: 'Most full systems', range: '$2,500–$8,000' },
+      ],
+      note: 'Depth, length, soil, and working around existing landscape or hardscape move the price.',
+    },
     related: ['retaining-walls', 'hardscaping', 'sod-installation'],
   },
   {

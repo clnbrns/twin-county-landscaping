@@ -34,9 +34,10 @@ const gallery = (images?.gallery ?? []).filter((src) => src !== hero);
 const beforeAfterPairs = BEFORE_AFTER[service.slug] ?? [];
 
 const SEO_OVERRIDES: Record<string, { title?: string; description?: string; aka?: string[] }> = {
+  // Aledo, Weatherford, Benbrook, Keller, Azle and Arlington have their own retaining wall pages.
   'retaining-walls': {
-    title: 'Retaining Wall Contractors | Aledo, Saginaw, North Richland Hills & Western DFW | Twin County',
-    description: 'Retaining wall contractors in Aledo, Saginaw, North Richland Hills, and Western DFW. Block, stone, and poured walls engineered for drainage and built to last 30+ years. Free in-person quote.',
+    title: 'Retaining Wall Contractors | Saginaw, North Richland Hills & Western DFW | Twin County',
+    description: 'Retaining wall contractors in Saginaw, North Richland Hills, and Western DFW. Block, stone, and poured walls engineered for drainage and built to last 30+ years. Free in-person quote.',
     aka: ['retaining wall contractors', 'retaining wall builders', 'segmental wall installation'],
   },
   'hardscaping': {
@@ -117,6 +118,21 @@ const schema = {
         <div class="aspect-[16/10] bg-brand-green-tint rounded-lg overflow-hidden">
           <img src={hero} alt={`${service.name} project in Aledo, TX`} width="1600" height="1000" class="w-full h-full object-cover" />
         </div>
+
+        {service.pricing && (
+          <div class="bg-brand-green-tint p-6 rounded-lg">
+            <h2 class="text-xl">What {service.pricing.label} usually costs</h2>
+            <ul class="mt-3 space-y-2 text-brand-ink">
+              {service.pricing.lines.map((l) => (
+                <li><span class="font-semibold">{l.item}:</span> {l.range}</li>
+              ))}
+            </ul>
+            <p class="mt-3 text-sm text-brand-muted">
+              {service.pricing.note} Typical installed ranges, not a quote. You get a written, itemized proposal after Lucas walks the yard.
+              {service.pricing.guide && <> <a href={service.pricing.guide.href}>{service.pricing.guide.text}</a>.</>}
+            </p>
+          </div>
+        )}
 
         {beforeAfterPairs.length > 0 && (
           <div>

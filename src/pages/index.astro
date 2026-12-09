@@ -7,22 +7,23 @@ import CTABanner from '../components/CTABanner.astro';
 import TestimonialBlock from '../components/TestimonialBlock.astro';
 import ServiceAreaMap from '../components/ServiceAreaMap.astro';
 import BeforeAfterSlider from '../components/BeforeAfterSlider.astro';
-import { SERVICES } from '../data/services';
+import { SERVICES, SERVICE_BY_SLUG, LEAD_SERVICE_SLUGS } from '../data/services';
 import { SERVICE_IMAGES } from '../data/serviceImages';
 import { SITE } from '../data/site';
 import { FEATURED_BEFORE_AFTER } from '../data/beforeAfter';
 
-const featuredServices = SERVICES.slice(0, 6);
+const leadServices = LEAD_SERVICE_SLUGS.map((s) => SERVICE_BY_SLUG[s]);
+const moreServices = ['landscape-design', 'sod-installation', 'leveling-grading'].map((s) => SERVICE_BY_SLUG[s]);
 ---
 <Base
-  title="Landscaping Company Near Aledo, TX & Western DFW | Twin County Outdoor Services"
-  description="Looking for a landscaping company near you in Aledo, Fort Worth, Weatherford, or anywhere in Western DFW? Twin County Outdoor Services builds retaining walls, paver patios, French drains, sod, and full landscape designs — including front-yard refreshes and complete backyard makeovers."
+  title="Retaining Walls, Drainage & Patios in Aledo, TX | Twin County Outdoor Services"
+  description="Aledo-based landscaping and hardscape contractor. Twin County Outdoor Services builds retaining walls, French drains, and paver patios for Aledo, Weatherford, Benbrook, and west Fort Worth yards, plus sod and full landscape design. Free in-person quotes."
   path="/"
 >
   <HeroSection
-    eyebrow="Aledo & Western DFW · Owner-Operated"
-    title="Aledo & Western DFW Landscaping & Hardscape Contractor"
-    subtitle="Serving Aledo, Benbrook, Weatherford, Fort Worth and Western DFW. Free quotes. Detailed proposals. Work that lasts."
+    eyebrow="Aledo Landscaping & Hardscape Contractor · Owner-Operated"
+    title="Retaining Walls, Drainage & Patios for Aledo & Parker County Yards"
+    subtitle="Slopes, standing water, and bare builder-grade backyards are what we fix. Serving Aledo, Willow Park, Hudson Oaks, Weatherford, Benbrook and west Fort Worth. Free in-person quotes and written proposals."
     image="/images/lucas-truck.webp"
   />
 
@@ -36,11 +37,18 @@ const featuredServices = SERVICES.slice(0, 6);
 
   <section class="container-x py-16">
     <div class="text-center max-w-2xl mx-auto mb-10">
-      <h2>What we build</h2>
-      <p class="text-brand-muted mt-2">From full landscape design to drainage solutions, we handle the whole yard.</p>
+      <h2>What we're known for</h2>
+      <p class="text-brand-muted mt-2">North Texas clay and sloped lots cause most yard problems. These three jobs solve them, and they are the work we do most.</p>
     </div>
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-      {featuredServices.map((s) => <ServiceCard slug={s.slug} name={s.name} short={s.short} image={SERVICE_IMAGES[s.slug]?.card} />)}
+      {leadServices.map((s) => <ServiceCard slug={s.slug} name={s.name} short={s.short} image={SERVICE_IMAGES[s.slug]?.card} />)}
+    </div>
+    <div class="text-center max-w-2xl mx-auto mt-14 mb-8">
+      <h3>And the rest of the yard</h3>
+      <p class="text-brand-muted mt-2">Design, sod, grading, and planting, usually as part of the same project.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      {moreServices.map((s) => <ServiceCard slug={s.slug} name={s.name} short={s.short} image={SERVICE_IMAGES[s.slug]?.card} />)}
     </div>
     <div class="text-center mt-8">
       <a href="/services" class="btn-secondary no-underline">View all services</a>

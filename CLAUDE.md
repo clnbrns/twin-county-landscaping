@@ -22,6 +22,7 @@ Astro static site for Twin County Outdoor Services (Aledo, TX landscaping/hardsc
 
 ## Working in this repo
 - The project lives in iCloud Drive, so everything is slow. `npm run build` takes about 4-5 minutes; run it in the background. The dev server (`tcos-dev` in `.claude/launch.json`, port 4321) takes 1-4 minutes to start and sometimes never comes up. If it stalls, verify with a production build and inspect `dist/`.
+- To look at a finished build in the browser, use the `tcos-dist` preview (serves `dist/` on port 4399). Run `npm run build` first.
 - Do not run `astro check`: `@astrojs/check` is not installed and it blocks on an interactive install prompt.
 - There are hidden Netlify stub forms in `src/layouts/Base.astro` named `quote` and `quick-quote`, the same names as the real forms. In source and local builds, select the real one with `form[data-netlify]`. On the live site Netlify strips that attribute, so select it with `form[action="/thank-you/"]`.
 
@@ -33,6 +34,12 @@ Astro static site for Twin County Outdoor Services (Aledo, TX landscaping/hardsc
 - `src/pages/services/[slug].astro` has `SEO_OVERRIDES` for hub-page titles. Only name cities there that do NOT have their own dedicated page for that service. The H1 on that template is hardcoded "in Aledo, TX" (known title/H1 mismatch, left alone on purpose).
 - `src/pages/areas/[slug].astro` has a smaller `SEO_OVERRIDES` (only `ranger-tx`). Check GSC page-level data before adding more.
 - `hardscaping-parker-county-tx.astro` is intentionally standalone (county, not city): no `GeoLinks`, not in the registry, manual links instead.
+
+## Service focus and pricing (Dec 2026, see `docs/market-study-2026-12.md`)
+- The business leads with retaining walls, drainage and patios. `LEAD_SERVICE_SLUGS` in `src/data/services.ts` drives the homepage and the top of `/services`.
+- Price boxes on service hub pages come from the optional `pricing` field in `services.ts`. Only use numbers Lucas has confirmed or that already appear in the city-page FAQs and cost guides, and keep them in sync. Sod is the only service with a stated minimum ($3,000); do not invent minimums.
+- The quote form has optional `budget` and `source` ("how did you hear about us") fields. Any new field must also be added to the hidden stub form in `Base.astro` or Netlify drops it.
+- Photo upload was deliberately not added to the form (Netlify file fields need a multipart POST and cap at 8 MB, which risks failed leads from phone photos). The form links to texting Lucas a photo instead.
 
 ## Service-area rules (do not invent coverage)
 - Core: Parker, Tarrant, Hood, Palo Pinto, Erath counties. Far cities (Arlington, Irving, Dallas, Frisco, McKinney) use "project-scope work that justifies the drive from Aledo" wording, never "regular route".

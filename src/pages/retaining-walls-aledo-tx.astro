@@ -1,0 +1,167 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import CTABanner from '../components/CTABanner.astro';
+import GeoLinks from '../components/GeoLinks.astro';
+import BeforeAfterSlider from '../components/BeforeAfterSlider.astro';
+
+const title = 'Retaining Wall Contractors in Aledo, TX | Twin County Outdoor Services';
+const description = 'Retaining walls in Aledo, TX from an Aledo-based crew. Chopped stone and block walls built with real drainage behind them for Walsh, Morningstar, and Parker County slope lots. Free in-person quote.';
+const path = '/retaining-walls-aledo-tx';
+
+const services = [
+  { name: 'Chopped stone walls', body: 'Natural chopped stone laid in courses with a matching cap, like the Silver Mist wall we built on an Aledo backyard slope. The look most Aledo homeowners ask for.' },
+  { name: 'Segmental block walls', body: 'Engineered block systems with a compacted base, a gravel drainage envelope, and geogrid where the height calls for it. The cost-effective choice for long runs.' },
+  { name: 'Failed wall replacement', body: 'Leaning, bowing, or blown-out walls demolished, hauled off, and rebuilt with the drainage the first wall never had.' },
+  { name: 'Slope stabilization', body: 'Walls at the base of an eroding bank that stop the washouts and give you flat, usable yard below.' },
+  { name: 'Terraced and tiered walls', body: 'Multi-level walls that turn a steep backyard into garden tiers and level lawn, with steps built in where you need them.' },
+  { name: 'Patio and pool grade walls', body: 'Short structural walls that hold the grade around patios, pools, and side yards on new-build lots.' },
+];
+
+const projects = [
+  {
+    href: '/projects/aledo-silver-mist-retaining-wall',
+    title: 'Silver Mist chopped stone wall',
+    body: 'A failed wall and a washed-out slope replaced with a new chopped stone wall, drain outlets through the face, and a regraded bank above it.',
+    img: '/images/projects/aledo-silver-mist-retaining-wall/after-2-gallery.webp',
+  },
+  {
+    href: '/projects/aledo-retaining-wall-slope',
+    title: 'Backyard slope stabilization',
+    body: 'A block wall at the base of an eroding Aledo backyard, with gravel and perforated pipe behind the full length. The family got their lawn back.',
+    img: '/images/services/retaining-walls/img-1033-gallery.webp',
+  },
+];
+
+const faqs = [
+  { q: 'How much does a retaining wall cost in Aledo?', a: 'Most block retaining walls we build run $40–$80 per face-foot installed, and natural or chopped stone runs $70–$150 per face-foot. A face-foot is one foot of length by one foot of height, so a wall 30 feet long and 3 feet tall is 90 face-feet. Height, access, demolition of an old wall, and the drainage the site needs are what move the number. Every quote is written and itemized after Lucas walks the yard.' },
+  { q: 'Do I need a permit for a retaining wall in Aledo?', a: 'It depends on where the lot sits and how tall the wall is. Aledo-area addresses fall under different jurisdictions: the City of Aledo, the City of Fort Worth (Walsh), or unincorporated Parker County. As a general rule, walls around 4 feet and taller need an engineered design. We confirm the requirement for your address before we build.' },
+  { q: 'Will my HOA need to approve the wall?', a: 'In most Aledo master-planned neighborhoods, yes. Walsh, Morningstar, and similar communities usually want materials and a layout submitted before work starts. Our written proposal spells out the stone or block, the height, and the location, so you have what the review committee asks for.' },
+  { q: 'Why did my old retaining wall fail?', a: 'Almost always water. Aledo clay holds water and swells, and a wall with no gravel backfill or drain outlet ends up holding back saturated soil it was never built for. It leans, bows, and eventually lets go. Every wall we build has a drainage path behind it and a way for the water to get out.' },
+  { q: 'How long does a retaining wall take to build?', a: 'Small garden walls take a day or two. Most backyard walls with excavation and drainage take about a week. Replacing a failed wall or building tiers takes longer because of the demolition and grading involved.' },
+];
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  serviceType: 'Retaining Wall Installation',
+  provider: { '@id': 'https://twincountyoutdoorservices.com/#business' },
+  areaServed: { '@type': 'City', name: 'Aledo', containedInPlace: { '@type': 'State', name: 'Texas' } },
+  description,
+};
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+<Base title={title} description={description} path={path} schema={[schema, faqSchema]}>
+  <Breadcrumb items={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/services' }, { label: 'Retaining Walls Aledo' }]} />
+
+  <section class="container-x py-12">
+    <h1>Retaining Wall Contractors in Aledo, TX</h1>
+    <p class="mt-4 text-lg text-brand-muted max-w-3xl">
+      Retaining walls are the work we do most, and Aledo is home. Lucas walks every yard in person, and every wall we build has real drainage behind it, because on Aledo clay that is what decides whether a wall is still standing in 30 years.
+    </p>
+
+    <div class="mt-8 grid lg:grid-cols-3 gap-10">
+      <div class="lg:col-span-2 space-y-10">
+        <div class="aspect-[16/10] bg-brand-green-tint rounded-lg overflow-hidden">
+          <img src="/images/projects/aledo-silver-mist-retaining-wall/after-1-gallery.webp" alt="Silver Mist chopped stone retaining wall built in an Aledo, TX backyard" width="1600" height="1000" class="w-full h-full object-cover" />
+        </div>
+
+        <div class="bg-brand-green-tint p-6 rounded-lg">
+          <h2 class="text-xl">What a retaining wall usually costs in Aledo</h2>
+          <ul class="mt-3 space-y-2 text-brand-ink">
+            <li><span class="font-semibold">Block walls:</span> $40–$80 per face-foot installed</li>
+            <li><span class="font-semibold">Natural and chopped stone:</span> $70–$150 per face-foot installed</li>
+          </ul>
+          <p class="mt-3 text-sm text-brand-muted">A face-foot is one foot long by one foot tall. Height, access, demolition, and drainage move the price. You get a written, itemized proposal after an in-person walkthrough. <a href="/blog/retaining-wall-cost-texas">See what drives retaining wall cost</a>.</p>
+        </div>
+
+        <div>
+          <h2>What we build in Aledo</h2>
+          <div class="mt-5 grid sm:grid-cols-2 gap-5">
+            {services.map((s) => (
+              <div class="bg-white border border-brand-green-tint rounded-lg p-5">
+                <h3 class="text-lg font-semibold text-brand-ink">{s.name}</h3>
+                <p class="mt-2 text-brand-muted text-sm">{s.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <h2>Before and after: an Aledo wall replacement</h2>
+          <p class="mt-2 text-brand-muted text-sm">Drag the slider. Same Aledo backyard, before and after the old wall came out.</p>
+          <div class="mt-4">
+            <BeforeAfterSlider
+              before="/images/projects/aledo-silver-mist-retaining-wall/before-1-gallery.webp"
+              after="/images/projects/aledo-silver-mist-retaining-wall/after-1-gallery.webp"
+              alt="Aledo retaining wall replacement before and after"
+            />
+          </div>
+        </div>
+
+        <div>
+          <h2>Retaining walls we have built in Aledo</h2>
+          <div class="mt-4 grid sm:grid-cols-2 gap-5">
+            {projects.map((p) => (
+              <a href={p.href} class="block bg-white border border-brand-green-tint rounded-lg overflow-hidden hover:border-brand-green-dark transition-colors no-underline">
+                <div class="aspect-[4/3] bg-brand-green-tint overflow-hidden">
+                  <img src={p.img} alt={`${p.title} in Aledo, TX`} loading="lazy" width="800" height="600" class="w-full h-full object-cover" />
+                </div>
+                <div class="p-5">
+                  <div class="font-semibold text-brand-ink">{p.title} →</div>
+                  <p class="mt-2 text-brand-muted text-sm">{p.body}</p>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <h2>Why drainage matters more than the stone</h2>
+          <p class="mt-2 text-brand-muted">Most of the failed walls we replace in Aledo were built with nothing behind them but dirt. Every wall we build gets:</p>
+          <ul class="mt-3 space-y-2 text-brand-muted">
+            <li>• A compacted crushed-rock base under the first course</li>
+            <li>• Gravel backfill behind the wall instead of native clay</li>
+            <li>• Perforated pipe or drain outlets so water has a way out</li>
+            <li>• Filter fabric between the soil and the gravel</li>
+            <li>• Geogrid reinforcement where the height calls for it</li>
+            <li>• The slope above regraded so runoff is not aimed at the wall</li>
+          </ul>
+          <p class="mt-3 text-brand-muted">If water is the bigger problem in your yard, see <a href="/drainage-aledo-tx">French drains and drainage in Aledo</a>.</p>
+        </div>
+
+        <div>
+          <h2>Neighborhoods we work in</h2>
+          <p class="mt-2 text-brand-muted">Walsh, Morningstar, Parks of Aledo, Bella Ranch, Bella Crossing, Bella Flora, La Madera, McDavid Springs, and the Annettas. New-build lots here are often graded steep toward the back fence or the house, and a wall is what turns that slope into usable yard.</p>
+        </div>
+
+        <div>
+          <h2>Aledo retaining wall FAQs</h2>
+          <div class="mt-4 space-y-5">
+            {faqs.map((f) => (
+              <div class="border-l-4 border-brand-green-dark pl-4">
+                <h3 class="text-lg font-semibold text-brand-ink">{f.q}</h3>
+                <p class="mt-2 text-brand-muted">{f.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <GeoLinks currentPath={path} />
+      </div>
+
+      <aside class="lg:sticky lg:top-24 lg:self-start"><QuoteForm compact /></aside>
+    </div>
+  </section>
+
+  <CTABanner title="Need a retaining wall in Aledo?" />
+</Base>

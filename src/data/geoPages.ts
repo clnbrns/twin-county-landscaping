@@ -70,6 +70,15 @@ export const GEO_PAGES: GeoPage[] = [
   },
   // Retaining walls
   {
+    href: '/retaining-walls-aledo-tx',
+    citySlug: 'aledo-tx',
+    city: 'Aledo',
+    serviceSlug: 'retaining-walls',
+    serviceName: 'Retaining Walls',
+    title: 'Retaining Walls in Aledo',
+    blurb: 'Chopped stone and block walls for Walsh, Morningstar, and Aledo slope lots, built with real drainage.',
+  },
+  {
     href: '/retaining-walls-azle-tx',
     citySlug: 'azle-tx',
     city: 'Azle',

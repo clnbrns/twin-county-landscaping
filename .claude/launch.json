@@ -4,9 +4,25 @@
     {
       "name": "tcos-dev",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
       "port": 4321,
       "autoPort": true,
+      "cwd": "."
+    },
+    {
+      "name": "tcos-dist",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "serve",
+        "dist",
+        "-l",
+        "4399",
+        "--no-clipboard"
+      ],
+      "port": 4399,
       "cwd": "."
     }
   ]

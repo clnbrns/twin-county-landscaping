@@ -14,6 +14,30 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    slug: 'aledo-silver-mist-retaining-wall',
+    title: 'Aledo Silver Mist Chopped Stone Retaining Wall',
+    city: 'Aledo',
+    services: ['retaining-walls', 'leveling-grading'],
+    hero: '/images/projects/aledo-silver-mist-retaining-wall/after-1-gallery.webp',
+    summary:
+      'A failed retaining wall and a washed-out backyard slope in Aledo, replaced with a new Silver Mist chopped stone wall with the drainage corrected behind it.',
+    story: [
+      'This Aledo backyard slopes down toward the house, and the old retaining wall at the bottom of the hill was no longer doing its job. The bank behind the patio had eroded down to bare, crumbling soil, and every rain moved a little more of the slope toward the house.',
+      'We demolished the old wall and hauled it off, then cut the bank back to a clean line across the full width of the yard. The new wall is Silver Mist chopped stone, laid in courses and finished with a matching cap. It runs the length of the slope and steps with the grade so the top stays level as the yard rises.',
+      'The drainage got fixed at the same time. A retaining wall that traps water behind it will eventually lean or blow out, which is usually how the old one failed in the first place. This wall has drain outlets through the face so water has somewhere to go instead of building up pressure behind the stone.',
+      'Once the wall was up we backfilled and regraded the slope above it, so the hill now ends at a clean stone edge instead of a washed-out ledge. The yard below the wall is flat and usable right up to the stone.',
+      'A retaining wall should do more than look good. It should work. This one is built to last and backed by our warranty.',
+    ],
+    beforeImage: '/images/projects/aledo-silver-mist-retaining-wall/before-1-gallery.webp',
+    afterImage: '/images/projects/aledo-silver-mist-retaining-wall/after-1-gallery.webp',
+    gallery: [
+      '/images/projects/aledo-silver-mist-retaining-wall/after-2-gallery.webp',
+      '/images/projects/aledo-silver-mist-retaining-wall/after-1-gallery.webp',
+      '/images/projects/aledo-silver-mist-retaining-wall/before-2-gallery.webp',
+      '/images/projects/aledo-silver-mist-retaining-wall/before-1-gallery.webp',
+    ],
+  },
+  {
     slug: 'aledo-pergola-paver-patio',
     title: 'Aledo Paver Patio & Pergola Rebuild',
     city: 'Aledo',

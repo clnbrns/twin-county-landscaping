@@ -6,6 +6,18 @@ export type BeforeAfterPair = {
 };
 
 export const BEFORE_AFTER: Record<string, BeforeAfterPair[]> = {
+  'retaining-walls': [
+    {
+      before: '/images/projects/aledo-silver-mist-retaining-wall/before-1-gallery.webp',
+      after: '/images/projects/aledo-silver-mist-retaining-wall/after-1-gallery.webp',
+      caption: 'Eroded slope and failed wall → new Silver Mist chopped stone retaining wall in Aledo, TX.',
+    },
+    {
+      before: '/images/projects/aledo-silver-mist-retaining-wall/before-2-gallery.webp',
+      after: '/images/projects/aledo-silver-mist-retaining-wall/after-2-gallery.webp',
+      caption: 'Same wall from the patio side, with drainage corrected behind it.',
+    },
+  ],
   'rock-beds': [
     {
       before: '/images/projects/aledo-pool-walkway/img-2344-gallery.webp',

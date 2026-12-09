@@ -262,6 +262,15 @@ export const GEO_PAGES: GeoPage[] = [
     blurb: 'Trimming, removals, and new tree planting for Walsh, Morningstar, and Parker County lots.',
   },
   {
+    href: '/tree-services-weatherford-tx',
+    citySlug: 'weatherford-tx',
+    city: 'Weatherford',
+    serviceSlug: 'tree-services',
+    serviceName: 'Tree Services',
+    title: 'Tree Services in Weatherford',
+    blurb: 'Tree planting, trimming, large tree work, and removals for Weatherford homes and acreage.',
+  },
+  {
     href: '/landscape-design-north-richland-hills-tx',
     citySlug: 'north-richland-hills-tx',
     city: 'North Richland Hills',

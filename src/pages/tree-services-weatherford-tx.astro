@@ -1,0 +1,148 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import CTABanner from '../components/CTABanner.astro';
+import GeoLinks from '../components/GeoLinks.astro';
+
+const title = 'Tree Service in Weatherford, TX: Planting, Trimming & Removal | Twin County';
+const description = 'Tree service in Weatherford, TX: tree planting, trimming, and removal for homes and acreage. Trimming $150-$600 per tree, removal $400-$1,500. Free in-person quote.';
+const path = '/tree-services-weatherford-tx';
+
+const services = [
+  { name: 'Tree planting', body: 'New trees picked for the lot, planted at the right depth, staked, and mulched. Sized for the space the tree will fill at maturity, with a watering plan for the first summer.' },
+  { name: 'Tree trimming & pruning', body: 'Canopy lifting, deadwood removal, and clearance off roofs, drives, and fence lines. Cuts made for the health of the tree, not a flat-top shear.' },
+  { name: 'Large tree work', body: 'Mature shade trees on Weatherford acreage and older in-town lots: heavy limbs over the house, split trunks, and canopies that have gone years without attention.' },
+  { name: 'Tree removal', body: 'Full removals for trees that are dead, failing, or too close to the house, with the wood cut up and hauled off.' },
+  { name: 'Storm damage cleanup', body: 'Broken limbs and downed trees cut up and cleared after wind and ice. Hanging limbs taken down before they fall on their own.' },
+  { name: 'Tree & shrub care', body: 'Ongoing pruning for ornamental trees and shrub lines as part of a full landscape, so the whole yard is kept by one crew.' },
+];
+
+const faqs = [
+  {
+    q: 'Do you plant trees in Weatherford?',
+    a: 'Yes. Tree planting is a regular part of our work in Weatherford, from a single shade tree in a front yard to rows of trees along an acreage drive. We help pick the species, bring the tree, plant it, and set you up with a watering plan.',
+  },
+  {
+    q: 'How much does tree trimming cost in Weatherford?',
+    a: 'Most residential tree trimming runs $150-$600 per tree depending on size and access. Large shade trees and storm cleanup can run higher. Every quote is itemized after an in-person look at the trees.',
+  },
+  {
+    q: 'How much does tree removal cost in Weatherford?',
+    a: 'Tree removal typically runs $400-$1,500 per tree depending on size, how close it is to a structure, and whether the stump is included. Acreage jobs with several trees are quoted as one project after we walk the property.',
+  },
+  {
+    q: 'What trees do well in Weatherford?',
+    a: 'Live oak, Chinquapin oak, cedar elm, and Texas redbud all hold up to Parker County heat. Soil changes from lot to lot around Weatherford, so we look at the ground and the drainage before recommending a species.',
+  },
+  {
+    q: 'When is the best time to plant a tree in Weatherford?',
+    a: 'Late fall through late winter. Roots get months to establish before summer heat arrives. Container-grown trees can also go in during spring, with closer attention to watering through the first summer.',
+  },
+  {
+    q: 'When should oak trees be trimmed?',
+    a: 'Avoid trimming oaks from February through June. That is when the beetles that spread oak wilt are most active, and fresh cuts attract them. Mid-summer and the coldest part of winter are the safer windows. Whatever the season, every cut on an oak should be sealed with wound paint right away.',
+  },
+  {
+    q: 'Do you work on acreage and large properties?',
+    a: 'Yes. Much of our Weatherford work is on larger lots and acreage. We can trim or remove several trees in one visit and combine tree work with grading, drainage, or landscape projects on the same property.',
+  },
+  {
+    q: 'A tree came down in a storm. Can you remove it?',
+    a: 'Yes. Call or text Lucas with a photo and he will tell you how soon we can get out. If a tree or limb is on a power line, call your electric provider first and stay clear of it.',
+  },
+];
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  serviceType: 'Tree Planting, Trimming & Removal',
+  provider: { '@id': 'https://twincountyoutdoorservices.com/#business' },
+  areaServed: { '@type': 'City', name: 'Weatherford', containedInPlace: { '@type': 'State', name: 'Texas' } },
+  description,
+};
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+<Base title={title} description={description} path={path} schema={[schema, faqSchema]}>
+  <Breadcrumb items={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/services' }, { label: 'Tree Services Weatherford' }]} />
+
+  <section class="container-x py-12">
+    <h1>Tree Service in Weatherford, TX</h1>
+    <p class="mt-4 text-lg text-brand-muted max-w-3xl">
+      Tree planting, trimming, large tree work, and removal for Weatherford homes and Parker County acreage. We are based next door in Aledo, and Weatherford is part of our regular service area. One crew handles the trees and the rest of the yard.
+    </p>
+
+    <div class="mt-8 grid lg:grid-cols-3 gap-10">
+      <div class="lg:col-span-2 space-y-10">
+        <div class="aspect-[16/10] bg-brand-green-tint rounded-lg overflow-hidden">
+          <img src="/images/services/tree-services/dsc05578-gallery.webp" alt="Tree service for Weatherford, TX: planting, trimming, and removal by Twin County Outdoor Services" width="1600" height="1000" class="w-full h-full object-cover" />
+        </div>
+
+        <div>
+          <h2>What we do</h2>
+          <div class="mt-5 grid sm:grid-cols-2 gap-5">
+            {services.map((s) => (
+              <div class="bg-white border border-brand-green-tint rounded-lg p-5">
+                <h3 class="text-lg font-semibold text-brand-ink">{s.name}</h3>
+                <p class="mt-2 text-brand-muted text-sm">{s.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <h2>Recent tree work</h2>
+          <div class="mt-4 grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
+            {[
+              '/images/services/tree-services/img-1165-gallery.webp',
+              '/images/services/tree-services/b5fb8346-0588-4965-b8ce-309ae61d22ae-gallery.webp',
+              '/images/services/tree-services/dsc05579-gallery.webp',
+              '/images/services/tree-services/img-0608-gallery.webp',
+              '/images/services/tree-services/img-0609-gallery.webp',
+              '/images/services/tree-services/img-6435-gallery.webp',
+            ].map((src) => (
+              <a href={src} class="block aspect-square bg-brand-green-tint rounded-md overflow-hidden">
+                <img src={src} alt="Tree work by Twin County Outdoor Services" loading="lazy" width="800" height="800" class="w-full h-full object-cover" />
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <h2>Weatherford areas we serve</h2>
+          <div class="mt-4 flex flex-wrap gap-2">
+            {['Silverado', 'Ranches at Parker Heights', 'Greenwood', 'Downtown Weatherford', 'Hudson Oaks', 'Willow Park', 'Brock'].map((n) => (
+              <span class="px-3 py-1 bg-brand-green-tint text-brand-ink rounded-full text-sm">{n}</span>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <h2>Weatherford tree service FAQs</h2>
+          <div class="mt-4 space-y-5">
+            {faqs.map((f) => (
+              <div class="border-l-4 border-brand-green-dark pl-4">
+                <h3 class="text-lg font-semibold text-brand-ink">{f.q}</h3>
+                <p class="mt-2 text-brand-muted">{f.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <GeoLinks currentPath={path} />
+      </div>
+
+      <aside class="lg:sticky lg:top-24 lg:self-start"><QuoteForm compact /></aside>
+    </div>
+  </section>
+
+  <CTABanner title="Got trees that need attention in Weatherford?" />
+</Base>

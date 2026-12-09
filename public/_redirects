@@ -11,9 +11,9 @@
 /service-areas/dallas-tx          /areas/dallas-tx/          301
 /service-areas/stephenville-tx    /areas/stephenville-tx/    301
 /service-areas/breckenridge-tx    /areas/breckenridge-tx/    301
+/service-areas/frisco-tx          /areas/frisco-tx/          301
+/service-areas/mckinney-tx        /areas/mckinney-tx/        301
 # Out-of-scope cities from old site → fall back to areas index
-/service-areas/frisco-tx          /areas/                    301
-/service-areas/mckinney-tx        /areas/                    301
 /service-areas/denton-tx          /areas/                    301
 /service-areas/ranger-tx          /areas/ranger-tx/          301
 # Catch-all for any other legacy /service-areas/* URL

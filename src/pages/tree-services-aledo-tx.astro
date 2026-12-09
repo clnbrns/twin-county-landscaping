@@ -5,16 +5,16 @@ import QuoteForm from '../components/QuoteForm.astro';
 import CTABanner from '../components/CTABanner.astro';
 import GeoLinks from '../components/GeoLinks.astro';
 
-const title = 'Tree Trimming & Tree Planting in Aledo, TX | Twin County Outdoor Services';
-const description = 'Tree trimming, removal, and tree planting in Aledo, TX. Shaping, deadwood removal, and new tree installation sized for Walsh, Morningstar, and Parker County lots. Free in-person quote.';
+const title = 'Tree Service in Aledo, TX: Trimming, Removal & Planting | Twin County';
+const description = 'Tree service in Aledo, TX: trimming, pruning, removal, storm cleanup, and new tree planting. Trimming $150-$600 per tree, removal $400-$1,500. Free in-person quote.';
 const path = '/tree-services-aledo-tx';
 
 const services = [
-  { name: 'Tree trimming & shaping', body: 'Structural trimming and canopy shaping for health, form, and safety — sized to the tree, not a flat-rate hack job.' },
-  { name: 'Deadwood & storm damage removal', body: 'Dead limbs and storm-damaged wood removed before they come down on a fence, roof, or vehicle.' },
+  { name: 'Tree trimming & pruning', body: 'Structural trimming and canopy shaping for health, form, and safety — sized to the tree, not a flat-rate hack job.' },
+  { name: 'Downed tree & storm damage removal', body: 'Dead limbs and storm-damaged wood removed before they come down on a fence, roof, or vehicle. Trees and limbs already on the ground get cut up and hauled off.' },
   { name: 'Tree removal', body: 'Full removals for trees that are dead, diseased, or planted too close to the house or foundation.' },
-  { name: 'New tree planting & installation', body: 'Trees selected and planted for Aledo clay and Texas heat — sized correctly for the space at maturity, not just today.' },
-  { name: 'Tree & shrub health care', body: 'Pruning and care for ornamentals and shrub lines as part of a full landscape, not a one-off drive-by trim.' },
+  { name: 'Tree planting & installation', body: 'Trees selected and planted for Aledo clay and Texas heat — sized correctly for the space at maturity, not just today.' },
+  { name: 'Tree & shrub care', body: 'Pruning and care for ornamentals and shrub lines as part of a full landscape, not a one-off drive-by trim.' },
 ];
 
 const faqs = [
@@ -25,6 +25,18 @@ const faqs = [
   {
     q: 'How much does tree removal cost in Aledo?',
     a: 'Tree removal in Aledo typically runs $400-$1,500 per tree depending on size, proximity to structures, and whether stump removal is included. We walk the property before quoting — every tree and lot is different.',
+  },
+  {
+    q: 'Do you remove downed trees after a storm in Aledo?',
+    a: 'Yes. Cutting up and hauling off downed trees and broken limbs is part of our storm-damage work. Call or text Lucas with a photo and he will tell you how soon we can get out. If a tree or limb is on a power line, call your electric provider first and stay clear of it.',
+  },
+  {
+    q: 'When should oak trees be trimmed in Aledo?',
+    a: 'Avoid trimming oaks from February through June. That is when the beetles that spread oak wilt are most active, and fresh cuts attract them. Mid-summer and the coldest part of winter are the safer windows. Whatever the season, every cut on an oak should be sealed with wound paint right away.',
+  },
+  {
+    q: 'Do you plant trees, or only trim and remove them?',
+    a: 'Both. We plant new trees as well as trim and remove them. We pick species that handle Aledo clay and summer heat, and size the tree for the space it will fill at maturity, not just the day it goes in.',
   },
   {
     q: 'What trees actually do well in Aledo?',
@@ -62,15 +74,15 @@ const faqSchema = {
   <Breadcrumb items={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/services' }, { label: 'Tree Services Aledo' }]} />
 
   <section class="container-x py-12">
-    <h1>Tree Trimming & Tree Planting in Aledo, TX</h1>
+    <h1>Tree Service in Aledo, TX</h1>
     <p class="mt-4 text-lg text-brand-muted max-w-3xl">
-      Trimming, shaping, removals, and new tree planting across Aledo — Walsh, Morningstar, Parks of Aledo, Bella Ranch, and the rest of Parker County. Lucas was raised here and knows which trees hold up on this soil.
+      Tree trimming, pruning, removal, storm cleanup, and new tree planting across Aledo — Walsh, Morningstar, Parks of Aledo, Bella Ranch, and the rest of Parker County. Lucas was raised here and knows which trees hold up on this soil.
     </p>
 
     <div class="mt-8 grid lg:grid-cols-3 gap-10">
       <div class="lg:col-span-2 space-y-10">
         <div class="aspect-[16/10] bg-brand-green-tint rounded-lg overflow-hidden">
-          <img src="/images/services/tree-services/b5fb8346-0588-4965-b8ce-309ae61d22ae-gallery.webp" alt="Tree trimming and planting in Aledo, TX" width="1600" height="1000" class="w-full h-full object-cover" />
+          <img src="/images/services/tree-services/b5fb8346-0588-4965-b8ce-309ae61d22ae-gallery.webp" alt="Tree service in Aledo, TX: trimming, removal, and planting" width="1600" height="1000" class="w-full h-full object-cover" />
         </div>
 
         <div>

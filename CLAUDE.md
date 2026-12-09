@@ -43,7 +43,8 @@ Astro static site for Twin County Outdoor Services (Aledo, TX landscaping/hardsc
 - GA4 measurement ID is in `src/data/site.ts` (`gaMeasurementId`); the GA4 property is "Twin County Outdoor Services" under the "Bearcat Turf" account.
 - `Base.astro` intercepts `form[data-netlify]` submits: POSTs to `/` via fetch, fires `generate_lead` (`form_name`, `lead_source`), then redirects to `/thank-you/` (noindex, excluded from sitemap). If the fetch fails it falls back to a native submit, and the thank-you page fires the event instead. `sessionStorage.lead_tracked` prevents double counting.
 - `tel:` and `sms:` link clicks fire `phone_click` / `sms_click`.
-- Manual GA4 step still needed (Admin -> Events): mark `generate_lead` and `phone_click` as key events. Submit one real test lead on the live site to confirm Netlify + GA4 both receive it.
+- Oct 22 - Dec 9, 2026: none of these custom events reached GA4. `define:vars` wraps the GA setup script in a function, so `gtag` was not global and every `typeof gtag` guard skipped the event. Fixed Dec 9 (`3582283`) with `window.gtag = ...`; keep it on `window`. `form_start` / `form_submit` in GA4 are enhanced-measurement events, not ours.
+- Manual GA4 step still needed (Admin -> Events): mark `generate_lead` and `phone_click` as key events. GA4 only lets you star an event after it has appeared in Recent events (up to 24 hours after it first fires); `phone_click` first fired Dec 9, 2026 from a test click. Submit one real test lead on the live site to confirm Netlify + GA4 both receive it.
 
 ## Memory note for Claude
 Auto-memory is machine-local. This file and `docs/seo-playbook.md` are the portable copy of that knowledge. Keep them updated instead of relying on memory.

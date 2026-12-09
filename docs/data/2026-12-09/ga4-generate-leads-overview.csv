@@ -1,0 +1,468 @@
+# ----------------------------------------
+# Generate leads overview
+# Account: Bearcat Turf
+# Property: Twin County Outdoor Services
+# ----------------------------------------
+#  
+# Start date: 20260101
+# End date: 20261209
+Nth week,New users
+0021,6
+0022,22
+0023,17
+0024,17
+0025,20
+0026,16
+0027,27
+0028,12
+0029,37
+0030,9
+0031,44
+0032,17
+0033,18
+0034,28
+0035,25
+0036,19
+0037,27
+0038,36
+0039,23
+0040,27
+0041,31
+0042,20
+0043,21
+0044,22
+0045,56
+0046,64
+0047,84
+0048,58
+0049,23
+
+# Start date: 20260101
+# End date: 20261209
+Nth week,Returning users
+0021,1
+0022,2
+0023,6
+0024,3
+0025,6
+0026,2
+0027,4
+0028,0
+0029,3
+0030,1
+0031,7
+0032,0
+0033,3
+0034,6
+0035,5
+0036,1
+0037,4
+0038,7
+0039,3
+0040,5
+0041,5
+0042,4
+0043,0
+0044,2
+0045,3
+0046,1
+0047,0
+0048,0
+0049,1
+
+# Start date: 20260101
+# End date: 20261209
+Nth week,Qualified leads
+0021,0
+0022,0
+0023,0
+0024,0
+0025,0
+0026,0
+0027,0
+0028,0
+0029,0
+0030,0
+0031,0
+0032,0
+0033,0
+0034,0
+0035,0
+0036,0
+0037,0
+0038,0
+0039,0
+0040,0
+0041,0
+0042,0
+0043,0
+0044,0
+0045,0
+0046,0
+0047,0
+0048,0
+0049,0
+
+# Start date: 20260101
+# End date: 20261209
+Nth week,Converted leads
+0021,0
+0022,0
+0023,0
+0024,0
+0025,0
+0026,0
+0027,0
+0028,0
+0029,0
+0030,0
+0031,0
+0032,0
+0033,0
+0034,0
+0035,0
+0036,0
+0037,0
+0038,0
+0039,0
+0040,0
+0041,0
+0042,0
+0043,0
+0044,0
+0045,0
+0046,0
+0047,0
+0048,0
+0049,0
+
+#  
+# Start date: 20260101
+# End date: 20261209
+Platform,Key events
+
+
+#  
+# Start date: 20260101
+# End date: 20261209
+First user primary channel group (Default Channel Group),New users
+Direct,576
+Organic Search,183
+Organic Social,25
+AI Assistant,20
+Paid Search,12
+Referral,10
+
+# How well do you retain your users?
+# Start date: 20261025
+# End date: 20261205
+Date,Week 0,Week 1,Week 2,Week 3,Week 4,Week 5
+Oct 25 - Oct 31,21
+Nov 1 - Nov 7,22
+Nov 8 - Nov 14,56
+Nov 15 - Nov 21,64
+Nov 22 - Nov 28,84
+Nov 29 - Dec 5,58
+
+#  
+# Start date: 20260101
+# End date: 20261209
+Audience name,Active users
+All Users,830
+
+#  
+# Start date: 20260101
+# End date: 20261209
+City,Active users
+Dallas,114
+Aledo,39
+Singapore,28
+Fort Worth,27
+Lucknow,26
+New York,23
+Ashburn,18
+Boardman,16
+Council Bluffs,15
+Weatherford,13
+Weihai,10
+North Charleston,9
+San Jose,9
+Keller,8
+Houston,7
+Austin,6
+Chicago,6
+Glenview,6
+Lahore,6
+Los Angeles,6
+Waukesha,5
+Colorado Springs,4
+Seattle,4
+Baytown,3
+Bedford,3
+Groningen,3
+Little Elm,3
+London,3
+Lubbock,3
+Medellin,3
+Miami Beach,3
+Mineral Wells,3
+Washington,3
+Arlington,2
+Aspen,2
+Atlanta,2
+Azle,2
+Bengaluru,2
+Birmingham,2
+Bremen,2
+Cape Town,2
+Charlotte,2
+Cologne,2
+Cresson,2
+Des Moines,2
+Flower Mound,2
+Guayaquil,2
+Hanoi,2
+Hiram,2
+Hyderabad,2
+Independence,2
+Islamabad,2
+Karachi,2
+Kemp,2
+Lagos,2
+Lille,2
+Long Beach,2
+Miami,2
+Mossoro,2
+Muhlhausen,2
+North Bergen,2
+Oklahoma City,2
+Paris,2
+Prineville,2
+Pune,2
+Reston,2
+Riyadh,2
+San Antonio,2
+San Francisco,2
+Santos,2
+Sao Paulo,2
+Scharbeutz,2
+Tallahassee,2
+Tulsa,2
+Victorville,2
+9144,1
+Abidjan,1
+Al Khobar,1
+Alachua,1
+Antofagasta,1
+Anyang-si,1
+Arad,1
+Atlixco,1
+Auburn,1
+Auckland,1
+Barra do Pirai,1
+Bauru,1
+Beijing,1
+Benbrook,1
+Bethlehem,1
+Bhopal,1
+Bielefeld,1
+Billings,1
+Bogota,1
+Boston,1
+Boyd,1
+Bredbury,1
+Briar,1
+Bridgeport,1
+Broken Arrow,1
+Bucharest,1
+Burlington,1
+Campo Grande,1
+Canton,1
+Caracas,1
+Carson,1
+Casa Grande,1
+Centerville,1
+Chemnitz,1
+Churchville,1
+Clinton,1
+Coimbatore,1
+Coleman,1
+Colombo,1
+Columbus,1
+Combine,1
+Corpus Christi,1
+Croydon,1
+Cumming,1
+Cupertino,1
+Daher,1
+Davao City,1
+Decatur,1
+Deer Park,1
+Delhi,1
+Denton,1
+Denver,1
+Depok,1
+Detroit,1
+Dholpur,1
+Dnipro,1
+Dorsten,1
+Doylestown,1
+Duque de Caxias,1
+Durango,1
+Durant,1
+Durham,1
+East Cobb,1
+Eastland,1
+El Raal,1
+Faisalabad,1
+Fayetteville,1
+Ferndale,1
+Flensburg,1
+Flint Hill,1
+Frisco,1
+Garland,1
+Gazipur,1
+Gori,1
+Grantville,1
+Guatemala City,1
+Hamburg,1
+Heidelberg,1
+Horizonte,1
+Huntsville,1
+Irving,1
+Jeddah,1
+Jefferson,1
+Jena,1
+Jhansi,1
+Joutsa,1
+Katapang,1
+Kettering,1
+Kolkata,1
+Kota Kinabalu,1
+La Mesa,1
+La Paz,1
+Lagoa Santa,1
+Lake Worth,1
+Lanham,1
+Le Mars,1
+Live Oak,1
+Long Branch,1
+Louisville,1
+Lulea,1
+Lynchburg,1
+Madhyabindu,1
+Mage,1
+Magnolia,1
+Managua,1
+Mansfield,1
+Marataizes,1
+Melvisharam,1
+Merced,1
+Mobile,1
+Monterrey,1
+Moscow,1
+Moses Lake,1
+Nairobi,1
+New Castle,1
+Noblestown,1
+Noida,1
+North Palm Beach,1
+Oak Ridge North,1
+Ocana,1
+Ouro Preto,1
+Overland Park,1
+Paco do Lumiar,1
+Patiala,1
+Pekanbaru,1
+Perdoes,1
+Peristeri,1
+Perugia,1
+Philadelphia,1
+Phoenix,1
+Pinole,1
+Plano,1
+Policka,1
+Port-Gentil,1
+Pouso Alegre,1
+Puyan Township,1
+Quito,1
+Ra'anana,1
+Racine,1
+Ranchi,1
+Rawalpindi,1
+Rendon,1
+Rio Grande City,1
+Rohnert Park,1
+Rotonda West,1
+Saint Charles,1
+San Angelo,1
+San Cristobal,1
+San Fernando,1
+San Juan,1
+San Pedro de la Paz,1
+San Ramon,1
+San Salvador,1
+Santa Clara,1
+Santa Clarita,1
+Santa Rosa,1
+Santiago,1
+Saratoga Springs,1
+Schaumburg,1
+Semenyih,1
+Seremban,1
+Seropedica,1
+Serra,1
+Shahjahanpur,1
+Sheboygan,1
+Sinzing,1
+Sohar,1
+South Brunswick Township,1
+Southfield,1
+Spanish Fork,1
+St. Louis,1
+Stafford,1
+Stephenville,1
+Stockholm,1
+Sutherlin,1
+Tangara da Serra,1
+Tarsus,1
+Tesistan,1
+The Dalles,1
+Toronto,1
+Tulungagung,1
+Ubatuba,1
+Valdosta,1
+Valencia,1
+Villahermosa,1
+Vilnius,1
+Watertown,1
+Weilheim,1
+Weslaco,1
+Wichita,1
+Willow Park,1
+Winchester,1
+Wylie,1
+Yorba Linda,1
+Zapopan,1
+
+#  
+# Start date: 20260101
+# End date: 20261209
+Session manual source,Sessions
+google,290
+chatgpt.com,32
+facebook.com,17
+duckduckgo,12
+homeservicebase.com,8
+bing,7
+m.facebook.com,5
+l.facebook.com,3
+yahoo,3
+127.0.0.1:8766,1
+ukc-excel.officeapps.live.com,1
+yelp.com,1
+
+#  
+# Start date: 20260101
+# End date: 20261209
+Nth day
